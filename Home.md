@@ -2,6 +2,17 @@ Welcome to the vergepos-api-gateway wiki!
 
 VergePOS is composed of two projects, one for the backend(this repo), and one for the front end. You need to set up both in your machine.
 
+# Before Cloning
+If you have xampp or apache, make sure to use the following folder structure:
+- htdocs <- server root folder
+  - vergepos
+    - api -
+      - vergepos-api-gateway - this repo
+    - app
+      - vergepos-app - the frontend app repo
+
+If you are not using xampp or apache, you need to modify a file in the frontend app to change the backend path
+
 # Setting Up the Backend
 
 ## Prerequisite
@@ -24,6 +35,18 @@ This project uses Laravel framework. Follow the steps for the basic installation
 6. php artisan migrate
 7. php artisan db:seed
 
-## Notes
+# Setting up the FrontEnd
+
+## Prerequisite
+Make sure to install [npm](https://www.npmjs.com/).
+
+## Steps
+The front end app uses VueJS. Follow the steps for the basic installation:
+1. `npm install`
+2. `npm run serve` for running the local server
+
+# Notes
 Both frontend and backend have submodules(a git repo inside a git repo). Whenever you need to update the submodule, use the following command:
 `git pull --recurse-submodules`
+
+
