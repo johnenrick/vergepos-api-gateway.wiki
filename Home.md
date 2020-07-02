@@ -11,7 +11,7 @@ If you have xampp or apache, make sure to use the following folder structure:
     - app
       - vergepos-app - the frontend app repo
 
-If you are not using xampp or apache, you need to modify a file in the frontend app to change the backend path
+If you are not using xampp or apache, you need to modify a file in the frontend app to change the backend path and the services in the database
 
 # Setting Up the Backend
 
