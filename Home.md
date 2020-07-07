@@ -34,6 +34,7 @@ This project uses Laravel framework. Follow the steps for the basic installation
 5. php artisan config:cache
 6. php artisan migrate
 7. php artisan db:seed
+8. php artisan db:seed --class=ServiceRestore
 
 # Setting up the FrontEnd
 
